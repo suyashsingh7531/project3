@@ -1,0 +1,36 @@
+body{
+    background-color: orange;
+}
+.head{
+    color: darkblue;
+}
+#bglime{
+    background-color: green;
+}
+.word{
+    color: red;
+}
+#para{
+    color: green;
+}
+.paragraph{
+    color: black;
+    font-size: x-large;
+}
+p{
+    color: white;
+}
+u{
+    color: blue;
+    background-color: yellow;
+}
+span{
+    color: darkblue;
+    background-color: blue;
+}
+section{
+    color: blue;
+}
+article{
+    color: red;
+}
